@@ -1,10 +1,15 @@
 import Reveal from './Reveal'
+import Critter from './Critter'
 import { MARQUEE_MEDIA } from '../content'
 export default function Welcome() {
   return (
     <section id="welcome">
-      <Reveal as="h2">Welcome to my<br /><em>little world</em></Reveal>
-      <Reveal as="p" className="sub">Everything in here is yours.</Reveal>
+      <Reveal as="h2">Welcome to our<br /><em>little world</em></Reveal>
+      <Reveal as="p" className="sub">Everything in here is ours.</Reveal>
+      <Reveal className="pals">
+        <Critter kind="bunny" size={86} delay={0} />
+        <Critter kind="bear" size={86} delay={0.8} />
+      </Reveal>
       <Reveal className="collage">
         <div className="collage-track">
           {MARQUEE_MEDIA.map((m, i) => (

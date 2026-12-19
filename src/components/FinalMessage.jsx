@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import Reveal from './Reveal'
+import Critter from './Critter'
 import { FINAL_MESSAGE, SIGNATURE } from '../content'
 export default function FinalMessage() {
   const [hearts, setHearts] = useState([])
@@ -17,6 +18,11 @@ export default function FinalMessage() {
       <Reveal as="h2">I’m so glad <em>it’s you.</em></Reveal>
       <Reveal as="p" className="m">{FINAL_MESSAGE}</Reveal>
       <Reveal className="sig">{SIGNATURE}</Reveal>
+      <Reveal className="pals">
+        <Critter kind="bunny" size={84} delay={0} />
+        <Critter kind="bear" size={84} delay={0.6} />
+        <Critter kind="cat" size={84} delay={1.2} />
+      </Reveal>
     </section>
   )
 }

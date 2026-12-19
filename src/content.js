@@ -4,7 +4,7 @@ export const PASSWORD_HINT = 'Hint: forever' // set to '' to hide the hint
 
 // Put audio files in /public/audio and reference them like '/audio/voice.mp3'.
 // Leave empty to keep the simulated placeholder player.
-export const VOICE_SRC = ''
+export const VOICE_SRC = './audio/WhatsApp Audio 2026-12-19 at 10.58.12 PM.mpeg'
 export const MUSIC_SRC = './audio/phir-le-aaya-dil.mp3'
 export const MUSIC_TITLE = 'Phir Le Aaya Dil'
 export const MUSIC_ARTIST = 'Our Song'
@@ -103,7 +103,7 @@ export const LETTER_TITLE = 'To You, One Last Time. ❤️'
 export const LETTER = [
   "I don't really know where to begin because there is so much I want to say, and I don't know if I'll ever get another chance to say all of this.",
   "I've genuinely enjoyed everything we built together. Every little memory, every conversation, every silly moment, every laugh, every argument and all the dreams we once talked about. I don't regret any of it.",
-  "I know we decided to part ways on 26th November, and I respect that. But just because we decided to step away doesn't mean my feelings disappeared overnight.",
+  "I know we decided to part ways on your terms, and I respect that. But just because we decided to step away doesn't mean my feelings disappeared overnight.",
   "I'm not going to force anything anymore. I'm giving this space to breathe and letting things happen on their own. I value what we have, but I also know it needs to go both ways. I'm happy to reconnect someday when we can both make efforts and be there for each other properly.",
   "I'm not shutting the door. I'm just stepping back and letting you figure out what you really want.",
   "And there's something I really want you to understand. I don't miss you only when I'm lonely or when I have nothing to do. I miss you when something exciting happens, when something good happens in my life and you're the first person I want to tell. I miss sharing the smallest things with you, telling you random stuff and having you as my best friend. Because you weren't just someone I loved, you became such a big part of my everyday life. You were the person I wanted to share everything with.",
@@ -161,3 +161,16 @@ export const POEM = [
 
 export const FINAL_MESSAGE = 'Out of every person, every place, every maybe, I found you. Thank you for being my soft place to land. I love you more than these little pages could ever hold.'
 export const SIGNATURE = 'yours, always ♡'
+
+export const CRITTER_MESSAGES = [
+  'I love you!',
+  'You make me smile',
+  'Sending you a big hug',
+  'I love you!',
+  'Miss you already',
+  'I love you to the moon',
+  'I love you!',
+  "You're my favourite person",
+  'Thinking of you ♡',
+  'Always cheering for you',
+]

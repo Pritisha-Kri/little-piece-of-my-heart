@@ -1,5 +1,6 @@
 import { Fragment, useState } from 'react'
 import Reveal from './Reveal'
+import Critter from './Critter'
 import { LETTER, LETTER_TITLE } from '../content'
 export default function LoveLetter() {
   const [open, setOpen] = useState(false)
@@ -8,6 +9,7 @@ export default function LoveLetter() {
       <Reveal as="h2">A letter, just <em>for you</em></Reveal>
       <Reveal as="p" className="sub">Sealed with all my love</Reveal>
       <div className={`env ${open ? 'open' : ''}`} onClick={() => !open && setOpen(true)}>
+        <Critter kind="cat" size={76} delay={0.4} className="cat-top" />
         <div className="back" />
         <div className="paper">
           {LETTER_TITLE && <h3>{LETTER_TITLE}</h3>}
