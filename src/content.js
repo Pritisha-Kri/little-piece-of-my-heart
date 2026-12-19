@@ -126,6 +126,8 @@ export const LETTER = [
   { bold: true, text: "I'm letting you go, not because I've stopped loving you, but because I don't want either of us to force something that should come naturally." },
   "And if life gives us another chance, I hope we make it beautiful this time.",
   { bold: true, text: "Somewhere in my heart, I'll always have a little hope for us." },
+  "And one more thing, can we just try being friends again? Not by pretending that nothing happened, but by leaving all the past misunderstandings, expectations and pressure behind us and starting fresh. We don't have to rush into anything or put any label on what we have. We can just be there for each other, understand each other, support each other emotionally and slowly see where things go. I don't want us to repeat the same mistakes. I just want us to have a chance to know each other again, without all the pressure we had before.",
+  "Because honestly, I need you in my life, and I don't know if you feel the same way or if you even want that anymore. But I wanted to tell you rather than keep wondering what could have been.",
   "With all my love,\nMe. ❤️",
 ]
 
